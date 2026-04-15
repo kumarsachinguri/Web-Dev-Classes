@@ -1,25 +1,33 @@
 *,
 *::before,
 *::after {
-    padding: 0;
-    margin: 0;
+    padding: 0px;
+    margin: 5px;
 }
 
 html,
 body {
-    /* width: 100%; */
     height: 100%;
+    background-color: rgb(152, 173, 192);
 }
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: rgba(218, 213, 213, 0.644);
+    padding: 10px 50px 10px 50px;
+    border-radius: 2rem;
+    width: 80%;
+    margin-left:6%;
 }
 
 header .logo {
     width: 2.6rem;
     height: 2.6rem;
+    border-radius: 30%;
+    border: 0.4rem solid #e5e7e9;
+
 }
 
 header .nav {
@@ -28,84 +36,44 @@ header .nav {
     align-items: center;
     justify-content: center;
     gap: 1rem;
-    /* default = 16px, */
+    font-size: large;
+    color: white;
 }
 
-/* display: inline; */
-/* 
-inline -> content render - no width, no height, line height
-inline-block -> width, height - but it'll render in same line
-block -> 100% width
-none
-
-visibility: hidden; -> to hide from view port
-*/
-
-/* .inline-block {
-    display: inline-block;
-    display: none;
-    visibility: hidden;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
+.card-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
 }
-
-.inline {
-    display: inline;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
-}
-
-.block {
-    display: block;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
-} */
-
-/* 
-height
-width
-
-padding
-margin
-
-flex
-    - direction
-    - align-items
-    - justify-content
-    - gap
-    - flex-wrap
-    - flex
-
-Border
-    - size, type/style, color
-    - radious
-
-Background
-    - color
-    - image
-
-    // can skip
-    - repeat
-    - attacment
-    - size
-    - position
-    - 
-*/
 
 .card {
-    width: 18rem;
-    height: 32rem;
+    width: 20rem;
+    height: 24.5rem;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
     background-color: rgb(212, 214, 230);
+    border-radius: 2rem;
+    padding: 20px 20px 20px 20px;
+    margin: 40px 0px 0px 0px;
 }
 
 .card-body {
     flex: 1;
+}
+
+.card-header-title {
+    color: #2191c4;
+}
+
+.card-header-btn {
+    color: #2191c4;
+    font-weight: bold;
+    font-size: 0.9rem;
+    background-color: #e5e7e9;
+    border-style: none;
+    border-radius: 4rem;
+    width: 5rem;
+    height: 2rem;
 }
 
 .card-header,
@@ -124,13 +92,15 @@ Background
 }
 
 .card-footer .card-footer-profile img {
-    width: 2.6rem;
-    height: 2.6rem;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1rem;
 }
 
 .card-footer .card-footer-action {
-    width: 2rem;
-    height: 2rem;
+    width: 3rem;
+    height: 3rem;
+
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -142,4 +112,92 @@ Background
     border: none;
     background-color: transparent;
     line-height: 0;
+}
+
+.card-paragraph {
+    line-height: 1.5;
+    font-size: 18px;
+    color: grey;
+    font-weight: 13px;
+}
+
+.card1 {
+    width: 20rem;
+    height: 26rem;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(212, 214, 230);
+    border-radius: 2rem;
+    padding: 20px 20px 20px 20px;
+    margin: 40px 0px 0px 0px;
+}
+
+.card1-body {
+    flex: 1;
+}
+
+.card1-header-title {
+    color: #2191c4;
+}
+
+.card1-header-btn {
+    color: #2191c4;
+    font-weight: bold;
+    font-size: 0.9rem;
+    background-color: #e5e7e9;
+    border-style: none;
+    border-radius: 4rem;
+    width: 5rem;
+    height: 2rem;
+}
+
+.card1-header,
+.card1-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card1-footer .card1-footer-profile {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.card1-footer .card1-footer-profile img {
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 1rem;
+}
+
+.card1-footer .card1-footer-action {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: orange;
+}
+
+.card1-footer .card1-footer-action button {
+    border: none;
+    background-color: transparent;
+    line-height: 0;
+}
+
+.card1-paragraph {
+    line-height: 1.5;
+    font-size: 18px;
+    color: grey;
+    font-weight: 13px;
+}
+
+.loginButton {
+    border-radius: 2rem;
+    background-color: #2191c4;
+    height: 2rem;
+    width: 4rem;
+    color: #e5e7e9;
+    border:none;
 }
