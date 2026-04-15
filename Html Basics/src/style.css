@@ -2,24 +2,30 @@
 *::before,
 *::after {
     padding: 0;
-    margin: 0;
+    margin: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 html,
 body {
     /* width: 100%; */
     height: 100%;
+     background-image: linear-gradient(to bottom right, rgb(223, 236, 247),  rgb(239, 240, 241));
 }
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: rgb(255, 254, 254);
+    border-radius: 1rem;
 }
 
 header .logo {
     width: 2.6rem;
     height: 2.6rem;
+    border: 5px solid whitesmoke;
+    border-radius: 1rem;
 }
 
 header .nav {
@@ -28,84 +34,46 @@ header .nav {
     align-items: center;
     justify-content: center;
     gap: 1rem;
-    /* default = 16px, */
+    color: rgb(148, 149, 149);
+
 }
 
-/* display: inline; */
-/* 
-inline -> content render - no width, no height, line height
-inline-block -> width, height - but it'll render in same line
-block -> 100% width
-none
-
-visibility: hidden; -> to hide from view port
-*/
-
-/* .inline-block {
-    display: inline-block;
-    display: none;
-    visibility: hidden;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
+.login-btn {
+    padding: 0.5rem 1rem;
+    background-color: rgb(43, 81, 248);
+    color: white;
+    border-radius: 35%;
+    border: none;
 }
-
-.inline {
-    display: inline;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
-}
-
-.block {
-    display: block;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
-} */
-
-/* 
-height
-width
-
-padding
-margin
-
-flex
-    - direction
-    - align-items
-    - justify-content
-    - gap
-    - flex-wrap
-    - flex
-
-Border
-    - size, type/style, color
-    - radious
-
-Background
-    - color
-    - image
-
-    // can skip
-    - repeat
-    - attacment
-    - size
-    - position
-    - 
-*/
 
 .card {
-    width: 18rem;
-    height: 32rem;
+    width: 20rem;
+    height: 25rem;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
-    background-color: rgb(212, 214, 230);
+    background-color: rgb(229, 242, 253);
+    margin-top: 10px;
+    border-radius: 1rem;
+    border: 1px solid white;
+    background-image: linear-gradient(to bottom right, rgb(229, 242, 253), white, rgb(239, 240, 241));
+}
+.card-container {
+    display: flex;
+    justify-content: space-between;     
 }
 
 .card-body {
     flex: 1;
+}
+.card-body p {
+    color:rgb(153, 162, 163); ;
+}
+.card-header-btn {
+    padding: 0.5rem 1rem;
+    background-color: white;
+    color: rgb(43, 81, 248);
+    border-radius: 5rem;
+    border: none;
 }
 
 .card-header,
@@ -126,6 +94,7 @@ Background
 .card-footer .card-footer-profile img {
     width: 2.6rem;
     height: 2.6rem;
+    border-radius: 1rem
 }
 
 .card-footer .card-footer-action {
@@ -135,11 +104,16 @@ Background
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: orange;
+    background-color: rgb(237, 141, 99);
+    
+}
+
+.card-header-title {
+    color: rgb(43, 81, 248);
 }
 
 .card-footer .card-footer-action button {
     border: none;
-    background-color: transparent;
     line-height: 0;
+    color: white;
 }
