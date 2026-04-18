@@ -2,24 +2,29 @@
 *::before,
 *::after {
     padding: 0;
-    margin: 0;
+    margin: 10px;
 }
 
 html,
 body {
-    /* width: 100%; */
     height: 100%;
+    background-image: linear-gradient(to bottom right, rgb(232, 248, 247), white, rgb(205, 189, 220));
 }
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: whitesmoke;
+    border-radius: 1rem;
+
 }
 
 header .logo {
     width: 2.6rem;
     height: 2.6rem;
+    border: 6px solid rgb(227, 225, 225);
+    border-radius: 1rem;
 }
 
 header .nav {
@@ -28,84 +33,42 @@ header .nav {
     align-items: center;
     justify-content: center;
     gap: 1rem;
-    /* default = 16px, */
+    color: rgb(97, 121, 132)
 }
 
-/* display: inline; */
-/* 
-inline -> content render - no width, no height, line height
-inline-block -> width, height - but it'll render in same line
-block -> 100% width
-none
-
-visibility: hidden; -> to hide from view port
-*/
-
-/* .inline-block {
-    display: inline-block;
-    display: none;
-    visibility: hidden;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
+.login-btn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 2rem;
+   
 }
 
-.inline {
-    display: inline;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
+.card-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
 }
-
-.block {
-    display: block;
-    width: 2rem;
-    height: 3rem;
-    background-color: orange;
-} */
-
-/* 
-height
-width
-
-padding
-margin
-
-flex
-    - direction
-    - align-items
-    - justify-content
-    - gap
-    - flex-wrap
-    - flex
-
-Border
-    - size, type/style, color
-    - radious
-
-Background
-    - color
-    - image
-
-    // can skip
-    - repeat
-    - attacment
-    - size
-    - position
-    - 
-*/
 
 .card {
-    width: 18rem;
-    height: 32rem;
+    width: 20rem;
+    height: 23rem;
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    background-color: rgb(212, 214, 230);
+    background-image: linear-gradient(to bottom right, rgb(223, 243, 244), white, rgb(247, 246, 248));
+    border-radius: 1.5rem;
+    border: 2px solid white;
 }
 
 .card-body {
     flex: 1;
+}
+
+.card-body p {
+    color: rgb(97, 121, 132)
 }
 
 .card-header,
@@ -114,6 +77,17 @@ Background
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+}
+
+.card-header-title {
+    color: blue
+}
+.card-header-btn{
+    color:blue;
+    background-color:white;
+    border:none;
+    border-radius:1rem;
+    padding:0.5rem;
 }
 
 .card-footer .card-footer-profile {
@@ -126,6 +100,7 @@ Background
 .card-footer .card-footer-profile img {
     width: 2.6rem;
     height: 2.6rem;
+    border-radius: 1rem;
 }
 
 .card-footer .card-footer-action {
@@ -135,11 +110,13 @@ Background
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: orange;
+    background-color: rgb(223, 105, 42);
+
 }
 
 .card-footer .card-footer-action button {
     border: none;
     background-color: transparent;
     line-height: 0;
+    color: white;
 }
