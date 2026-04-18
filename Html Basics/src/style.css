@@ -3,32 +3,67 @@
 *::after {
     padding: 0;
     margin: 0;
+
 }
 
-html,
-body {
+html {
     /* width: 100%; */
     height: 100%;
+}
+
+body {
+    /* height:100%; */
+    font-family: Arial;
+    background-image: linear-gradient(to bottom, rgb(212, 240, 239), rgba(231, 227, 209, 0.959));
 }
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin: 4rem;
+    background-color: white;
+    padding: 0rem 3rem;
+    border-radius: 1rem;
+    height: 6rem;
+}
+
+img {
+    border: none;
+    border-radius: 0.5rem;
 }
 
 header .logo {
     width: 2.6rem;
     height: 2.6rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    background-image: linear-gradient(to bottom, rgb(212, 240, 239), rgba(231, 227, 209, 0.959));
 }
+/* 
+header img {
+    border: none;
+    border-radius: 4rem;
+} */
 
 header .nav {
     list-style: none;
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 1rem;
+    justify-content: space-between;
+    gap: 4rem;
+    line-height: 200%;
+    color: grey;
     /* default = 16px, */
+}
+
+header .nav li button {
+    color: white;
+    background-color: rgb(71, 62, 234);
+    border: none;
+    height: 2rem;
+    width: 4rem;
+    border-radius: 1rem
 }
 
 /* display: inline; */
@@ -94,18 +129,30 @@ Background
     - position
     - 
 */
+main {
+    display: flex;
+    margin-top: 3rem;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0rem 4rem;
+}
 
 .card {
-    width: 18rem;
-    height: 32rem;
+    width: 22rem;
+    height: 100%;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
-    background-color: rgb(212, 214, 230);
+    gap: 2rem;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    background-image: linear-gradient(to bottom, rgb(200, 240, 239), rgba(234, 227, 198, 0.959));
+
 }
 
 .card-body {
-    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .card-header,
@@ -113,7 +160,21 @@ Background
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+}
+
+.card .card-header .card-header-title {
+    color: blue;
+}
+
+.card .card-header .card-header-btn {
+    color: blue;
+    background-color: white;
+    border: none;
+    width: 4rem;
+    height: 2rem;
+    border-radius: 1rem;
+
+
 }
 
 .card-footer .card-footer-profile {
@@ -141,5 +202,8 @@ Background
 .card-footer .card-footer-action button {
     border: none;
     background-color: transparent;
+    color: white;
+    background-color: orange;
     line-height: 0;
+    font-weight: bold;
 }
